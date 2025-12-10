@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Menú Estilo Call of Duty</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Impact", sans-serif;
+            background: url('https://i.pinimg.com/1200x/28/5f/a8/285fa812c3ca83578c1a9b2e25fa30cf.jpg') no-repeat center/cover;
+            height: 100vh;
+            color: white;
+        }
+
+        .menu {
+            background: rgba(0, 0, 0, 0.65);
+            width: 250px;
+            padding: 20px;
+            border-left: 4px solid #e6a800;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .menu h1 {
+            margin-top: 0;
+            font-size: 28px;
+            letter-spacing: 2px;
+            color: #e6a800;
+            text-shadow: 0 0 10px black;
+        }
+
+        details {
+            margin: 10px 0;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 10px;
+            border: 1px solid #444;
+        }
+
+        summary {
+            cursor: pointer;
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        details p {
+            margin: 8px 0 0;
+            font-size: 15px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <h1>CALL OF DUTY MENU</h1>
+
+        <details>
+            <summary><a href="campaña.html">Campaña</a></summary>
+            <p>Modo historia, misiones cinemáticas.</p>
+        </details>
+
+        <details>
+            <summary><a href="Multijugador.html">Multijugador</a></summary>
+            <p>Partidas rápidas, duelo por equipos, dominio.</p>
+        </details>
+
+        <details>
+            <summary><a href="Zombis.html">Zombis</a></summary>
+            <p>Mapas, mejoras y oleadas.</p>
+        </details>
+
+        <details>
+            <summary><a href="Armería.html">Armería</a></summary>
+            <p>Armas, accesorios, equipamiento.</p>
+        </details>
+    </div>
+</body>
+</html>
